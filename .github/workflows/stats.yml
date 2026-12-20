@@ -1,0 +1,34 @@
+name: Generate stats card
+
+on:
+  schedule:
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - scripts/render-stats.mjs
+      - .github/workflows/stats.yml
+
+permissions:
+  contents: write
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Render card
+        run: node scripts/render-stats.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
+
+      - uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "chore(stats): refresh analytics card"
+          file_pattern: assets/*.svg
+          commit_author: github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>
