@@ -85,11 +85,8 @@ I'm an **AI engineer and open-source contributor** working at the intersection o
 |:---|:---|:---|:---|
 | **[AgentAudit](https://github.com/Adarsh-Me/Agent-Audit)** | Buy-readiness audit engine for AI-agent-facing stores — controlled LLM trials with bootstrap confidence intervals, an MCP endpoint, CI-backed metrics, and a human-gated remediation loop. | Next.js · FastAPI · MCP · Razorpay | [Live](https://agentaudt.netlify.app/) |
 | **[Image-SDK](https://github.com/Adarsh-Me/Image-SDK)** | Unified TypeScript client for AI image generation and editing across Flux, OpenAI, Stability, Google Imagen, Replicate, fal.ai, Ideogram, and Recraft. | TypeScript · tsup · Vitest | [npm](https://www.npmjs.com/package/@image-sdk/sdk) |
-| **[VANI 2.0](https://github.com/Adarsh-Me/Vaani2.0)** | On-device walkie-talkie for Indic field teams — offline speech recognition, translation, and synthesis over Bluetooth LE in 11 languages. | Kotlin · Jetpack Compose · ONNX Runtime | [Release](https://github.com/Adarsh-Me/Vaani2.0/releases) |
 | **[Lumiere Shorts Generator](https://github.com/Adarsh-Me/Lumiere-Shorts-Generator)** | Turns a topic into a finished vertical short — AI-written script, per-scene images, narration, and in-browser video assembly. | Next.js · React · WebCodecs · FFmpeg.wasm | [Live](https://lumierevid.netlify.app/) |
-| **[INK STRIKER](https://github.com/Adarsh-Me/INK_SOCCER)** | Cel-shaded arcade soccer on a snowy dusk pitch — custom fixed-step physics, procedural world geometry, and a deterministic Playwright capture harness. | Three.js · Vite · TypeScript | — |
-| **[ARGUS-LEO](https://github.com/Adarsh-Me/Argus-Leo)** | LEO conjunction-screening dashboard — TLE ingest, SGP4 propagation, explainable risk scoring, and a rotatable 3D mission-control globe. | FastAPI · SGP4 · Three.js | — |
-| **[Optyra](https://github.com/Adarsh-Me/optyra)** | Background worker that monitors 16 open-source orgs for fresh, claimable issues — rule-based scoring, AI summaries, and ranked Telegram alerts. | Python · asyncio · Postgres · Docker | — |
+| **[INK STRIKER](https://github.com/Adarsh-Me/INK_SOCCER)** | Cel-shaded arcade soccer on a snowy dusk pitch — custom fixed-step physics, procedural world geometry, and a deterministic Playwright capture harness. | Three.js · Vite · TypeScript | [Live](https://statuesque-sorbet-6329b0.netlify.app) |
 
 ## Tech Stack
 
